@@ -1,0 +1,42 @@
+article {
+  background-color: white;
+}
+body {
+  background-color: rgb(187, 187, 187);
+}
+
+.seats {
+  color: rgb(174, 21, 21);
+}
+
+.table {
+  color: rgb(0, 140, 255);
+}
+
+button {
+  margin: 30px 50px 30px;
+  padding: 10px 350px 10px;
+  background-color: green;
+  color: white;
+}
+button:hover {
+  cursor: pointer;
+}
+
+.badPrice {
+  color: red;
+}
+
+.goodPrice {
+  font-size: 32px;
+  color: green;
+}
+
+h2 {
+  font-weight: bold;
+  font-size: 30px;
+}
+
+p {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
